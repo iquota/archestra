@@ -860,5 +860,6 @@
   "https://mcp.circleci.com/v1/mcp",
   "https://github.com/ChromeDevTools/chrome-devtools-mcp",
   "https://github.com/CoplayDev/unity-mcp",
-  "https://github.com/matlab/matlab-mcp-server"
+  "https://github.com/matlab/matlab-mcp-server",
+  "https://iquota.io/mcp"
 ]
